@@ -11,6 +11,7 @@ export function Hero() {
       <h1 className="max-w-3xl text-balance font-serif text-5xl font-semibold leading-tight tracking-tight md:text-7xl">
         Weirdly Wired, <span className="text-primary">Warmly Built</span>
       </h1>
+      <p className="mt-4 text-lg font-medium text-primary">Now on GitHub</p>
       <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
         {site.whatItIs}. {site.whyItMatters}.
       </p>
