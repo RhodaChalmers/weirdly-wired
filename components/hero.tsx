@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export function Hero() {
@@ -16,14 +16,11 @@ export function Hero() {
       </p>
       <div className="mt-10 flex flex-wrap items-center gap-4">
         <a
-          href={site.url}
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#projects"
           className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 font-medium text-primary-foreground transition-opacity hover:opacity-90"
         >
           See the projects
-          <ArrowUpRight className="size-4" aria-hidden="true" />
-          <span className="sr-only">(opens in a new tab)</span>
+          <ArrowDown className="size-4" aria-hidden="true" />
         </a>
         <a
           href="#about"
