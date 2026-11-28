@@ -21,7 +21,9 @@ export function ProjectsSection() {
             <Globe className="size-6" aria-hidden="true" />
           </div>
           <div className="min-w-0">
-            <p className="font-serif text-xl font-semibold text-card-foreground">{site.name}</p>
+            <p className="font-serif text-xl font-semibold text-card-foreground">
+              Wayfarer Station: Your next job is out there
+            </p>
             <p className="break-all text-sm text-muted-foreground">{site.urlLabel}</p>
           </div>
         </div>
