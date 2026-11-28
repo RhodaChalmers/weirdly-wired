@@ -7,7 +7,7 @@ export function CreditsSection() {
         <h2 id="credits-heading" className="text-sm font-medium uppercase tracking-wider opacity-80">
           Who made it
         </h2>
-        <p className="mt-4 max-w-3xl text-balance font-serif text-3xl leading-snug md:text-5xl">
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed">
           {site.maker}, with the help of {site.helpers}.
         </p>
       </div>
